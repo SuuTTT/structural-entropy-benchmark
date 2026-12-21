@@ -3,7 +3,7 @@
 **Structural Entropy: A Decade Survey of Theory, Algorithms, Learning Paradigms, and Applications**
 Dingli Su, Hao Peng, Yicheng Pan, Angsheng Li.
 *Transactions on Graph Intelligence and Network Applications*, 2026 (online first, 18 December 2026).
-Version of record: https://doi.org/10.53941/tgina.2027.100006 (open access, CC BY 4.0).
+Version of record: https://doi.org/10.53941/tgina.2027.100007 (open access, CC BY 4.0).
 
 This benchmark repository is the paper's companion: the corpus (`corpus/`), the harness and the
 per-run results that every number in the paper comes from.
@@ -29,6 +29,6 @@ row: Graph W, Repr. 2D, Optim. Ga). For citation, use the version of record abov
   journal = {Transactions on Graph Intelligence and Network Applications},
   year    = {2026},
   note    = {Online first},
-  doi     = {10.53941/tgina.2027.100006}
+  doi     = {10.53941/tgina.2027.100007}
 }
 ```

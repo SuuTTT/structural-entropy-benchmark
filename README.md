@@ -2,7 +2,7 @@
 
 > **Paper.** Su, Peng, Pan, Li. *Structural Entropy: A Decade Survey of Theory, Algorithms, Learning
 > Paradigms, and Applications.* Transactions on Graph Intelligence and Network Applications, 2026.
-> [doi.org/10.53941/tgina.2027.100006](https://doi.org/10.53941/tgina.2027.100006) ·
+> [doi.org/10.53941/tgina.2027.100007](https://doi.org/10.53941/tgina.2027.100007) ·
 > source, PDF and BibTeX in [`paper/`](paper/) · web page: https://suuttt.github.io/structural-entropy-benchmark/paper/
 
 A reproducible benchmark of structural-entropy (SE) methods across the three SE

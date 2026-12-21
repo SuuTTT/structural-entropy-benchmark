@@ -9,7 +9,7 @@ Dingli Su, Hao Peng, Yicheng Pan, Angsheng Li.
 *Transactions on Graph Intelligence and Network Applications*, 2026, online first (18 December 2026).
 Open access, CC BY 4.0.
 
-- **Version of record:** [doi.org/10.53941/tgina.2027.100006](https://doi.org/10.53941/tgina.2027.100006)
+- **Version of record:** [doi.org/10.53941/tgina.2027.100007](https://doi.org/10.53941/tgina.2027.100007)
 - **PDF (published text):** [journal/main.pdf](https://github.com/SuuTTT/structural-entropy-benchmark/blob/main/paper/journal/main.pdf) · [LaTeX source](https://github.com/SuuTTT/structural-entropy-benchmark/tree/main/paper/journal)
 - **Extended version** (material shortened during review restored, kept up to date): [paper/extended](https://github.com/SuuTTT/structural-entropy-benchmark/tree/main/paper/extended)
 - **Code and results:** [benchmark repository](https://github.com/SuuTTT/structural-entropy-benchmark) · [survey corpus (84 papers)](https://github.com/SuuTTT/structural-entropy-benchmark/tree/main/corpus) · [selib library](https://github.com/SuuTTT/selib)
@@ -27,6 +27,6 @@ Graphs and networks are now a common language for artificial intelligence, from 
   journal = {Transactions on Graph Intelligence and Network Applications},
   year    = {2026},
   note    = {Online first},
-  doi     = {10.53941/tgina.2027.100006}
+  doi     = {10.53941/tgina.2027.100007}
 }
 ```

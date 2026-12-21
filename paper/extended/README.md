@@ -4,7 +4,7 @@
 D. Su, H. Peng, Y. Pan, A. Li.
 
 Version of record: *Transactions on Graph Intelligence and Network Applications*, 2026,
-https://doi.org/10.53941/tgina.2027.100006. Please cite the version of record.
+https://doi.org/10.53941/tgina.2027.100007. Please cite the version of record.
 
 This is a longer version of the article. It keeps the published text and adds material that was
 shortened during review: about 40 further structural-entropy papers and the passages, table rows
